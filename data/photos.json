@@ -2427,5 +2427,65 @@
       "large": "/photos/large/280c7d1f1dea37f43e94.webp",
       "marker": "/photos/markers/280c7d1f1dea37f43e94.webp"
     }
+  },
+  {
+    "id": "5c72e36a67422b469498",
+    "originalFilename": "IMG_2575.jpg",
+    "contentHash": "5c72e36a67422b469498a1cb44cec2a1305bb14f904c9808284719d1a648c00e",
+    "takenAt": "2026-12-28T03:27:39.000Z",
+    "takenAtSource": "exif",
+    "latitude": -37.919219444444444,
+    "longitude": 147.71955833333334,
+    "detectedLocationName": "Paynesville, Victoria, Australia",
+    "derivatives": {
+      "thumb": "/photos/thumbs/5c72e36a67422b469498.webp",
+      "large": "/photos/large/5c72e36a67422b469498.webp",
+      "marker": "/photos/markers/5c72e36a67422b469498.webp"
+    }
+  },
+  {
+    "id": "1786c9db4ff0765530ce",
+    "originalFilename": "IMG_2579.jpg",
+    "contentHash": "1786c9db4ff0765530ce1f73ff6af41cf416f0eec74f916227633d56c71f6abf",
+    "takenAt": "2026-12-31T03:53:00.000Z",
+    "takenAtSource": "exif",
+    "latitude": -37.565425,
+    "longitude": 149.1531361111111,
+    "detectedLocationName": "Cann River, Victoria, Australia",
+    "derivatives": {
+      "thumb": "/photos/thumbs/1786c9db4ff0765530ce.webp",
+      "large": "/photos/large/1786c9db4ff0765530ce.webp",
+      "marker": "/photos/markers/1786c9db4ff0765530ce.webp"
+    }
+  },
+  {
+    "id": "4b4665b264acf86cd65f",
+    "originalFilename": "WhatsApp Image 2026-12-31 at 16.00.09.jpeg",
+    "contentHash": "4b4665b264acf86cd65f3118bf26dc44c5e97b12f2a57cb9f5acee719fee9845",
+    "takenAt": "2026-12-31T05:41:04.627Z",
+    "takenAtSource": "fileModified",
+    "latitude": null,
+    "longitude": null,
+    "detectedLocationName": null,
+    "derivatives": {
+      "thumb": "/photos/thumbs/4b4665b264acf86cd65f.webp",
+      "large": "/photos/large/4b4665b264acf86cd65f.webp",
+      "marker": "/photos/markers/4b4665b264acf86cd65f.webp"
+    }
+  },
+  {
+    "id": "174eeaecd697ca0edd1c",
+    "originalFilename": "WhatsApp Image 2026-11-24 at 10.16.32.jpeg",
+    "contentHash": "174eeaecd697ca0edd1cfeb8c369a6994126ee6f57912ae7f19ea2ad57ea5daa",
+    "takenAt": "2026-12-31T05:41:38.229Z",
+    "takenAtSource": "fileModified",
+    "latitude": null,
+    "longitude": null,
+    "detectedLocationName": null,
+    "derivatives": {
+      "thumb": "/photos/thumbs/174eeaecd697ca0edd1c.webp",
+      "large": "/photos/large/174eeaecd697ca0edd1c.webp",
+      "marker": "/photos/markers/174eeaecd697ca0edd1c.webp"
+    }
   }
 ]
