@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:57:51.903Z",
+  "generatedAt": "2026-12-31T06:07:19.281Z",
   "tags": [
     "big things",
     "biggish things",
@@ -2780,6 +2780,22 @@
       }
     },
     {
+      "id": "174eeaecd697ca0edd1c",
+      "title": "Cow",
+      "takenAt": "2026-11-24T17:41:00.000Z",
+      "latitude": -38.51531831105668,
+      "longitude": 145.3449541975961,
+      "displayLocationName": "Newhaven, Victoria",
+      "tags": [
+        "big things"
+      ],
+      "derivatives": {
+        "thumb": "/photos/thumbs/174eeaecd697ca0edd1c.webp",
+        "large": "/photos/large/174eeaecd697ca0edd1c.webp",
+        "marker": "/photos/markers/174eeaecd697ca0edd1c.webp"
+      }
+    },
+    {
       "id": "5c72e36a67422b469498",
       "title": "Dolphin",
       "takenAt": "2026-12-28T03:27:39.000Z",
@@ -2825,22 +2841,6 @@
         "thumb": "/photos/thumbs/4b4665b264acf86cd65f.webp",
         "large": "/photos/large/4b4665b264acf86cd65f.webp",
         "marker": "/photos/markers/4b4665b264acf86cd65f.webp"
-      }
-    },
-    {
-      "id": "174eeaecd697ca0edd1c",
-      "title": "Cow",
-      "takenAt": "2026-12-31T05:41:38.229Z",
-      "latitude": -38.51531831105668,
-      "longitude": 145.3449541975961,
-      "displayLocationName": "Newhaven, Victoria",
-      "tags": [
-        "big things"
-      ],
-      "derivatives": {
-        "thumb": "/photos/thumbs/174eeaecd697ca0edd1c.webp",
-        "large": "/photos/large/174eeaecd697ca0edd1c.webp",
-        "marker": "/photos/markers/174eeaecd697ca0edd1c.webp"
       }
     }
   ]

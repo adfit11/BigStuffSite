@@ -1647,7 +1647,8 @@
       ],
       "latitudeOverride": -38.51531831105668,
       "longitudeOverride": 145.3449541975961,
-      "displayLocationNameOverride": "Newhaven, Victoria"
+      "displayLocationNameOverride": "Newhaven, Victoria",
+      "takenAtOverride": "2026-11-24T17:41:00.000Z"
     }
   }
 }
